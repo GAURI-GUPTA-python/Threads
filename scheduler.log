@@ -125570,3 +125570,13 @@
 [2026-12-09 06:59:51] No pending posts in queue. Nothing to do.
 [2026-12-09 06:59:51] No changes made to posts.csv this run.
 [2026-12-09 06:59:51] Script finished normally.
+[2026-12-09 18:50:10] Script started. Working directory: /home/runner/work/Threads/Threads
+[2026-12-09 18:50:10] .env file found at /home/runner/work/Threads/Threads/.env, loading...
+[2026-12-09 18:50:10] THREADS_USER_ID loaded: YES
+[2026-12-09 18:50:10] THREADS_ACCESS_TOKEN loaded: YES (200 chars)
+[2026-12-09 18:50:10] Loaded 96 row(s) from posts.csv
+[2026-12-09 18:50:10] Current time: 2026-12-09 18:50
+[2026-12-09 18:50:10] Found 0 row(s) with status 'pending'
+[2026-12-09 18:50:10] No pending posts in queue. Nothing to do.
+[2026-12-09 18:50:10] No changes made to posts.csv this run.
+[2026-12-09 18:50:10] Script finished normally.
